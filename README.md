@@ -2,7 +2,7 @@
 
 Python project that visualizes how digital data is converted from bits into modulated waveforms and back.
 
-## Why make this
+## Motivation
 
 I wanted a simple way to see what is actually happening to a signal during digital modulation. Instead of only working with equations or diagrams, ModuSim lets you enter your own bits and watch them turn into a baseband signal, interact with a carrier, and become a transmitted waveform.
 
