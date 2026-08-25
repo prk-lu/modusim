@@ -70,4 +70,5 @@ def plot_signals(
     axes[3].grid()
 
     plt.tight_layout()
+    plt.savefig("modulation.png", dpi=300, bbox_inches="tight")
     plt.show()
