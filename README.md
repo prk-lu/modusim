@@ -32,3 +32,8 @@ I wanted a simple way to see what is actually happening to a signal during digit
 - Python
 - NumPy
 - Matplotlib
+
+## Resources
+
+- [Wireless Communication Systems Playlist](https://www.youtube.com/watch?v=wPdeF2EnwuM&list=PLTd6ceoshprdYxPhsPcR6yWLMeqsU3t9M)  
+  A helpful introduction to digital communications and wireless system. I used it as a reference while building ModuSim.
