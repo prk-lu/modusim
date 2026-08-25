@@ -15,6 +15,10 @@ I wanted a simple way to see what is actually happening to a signal during digit
 - Custom or randomly generated bit sequences
 - Visualizes baseband, carrier, and transmitted waveforms
 
+## Example
+
+![BPSK example](example/bpsk.png)
+
 ## How It Works
 
 - The program takes a binary sequence such as `1001011010100101`.
