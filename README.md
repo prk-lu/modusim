@@ -36,4 +36,4 @@ I wanted a simple way to see what is actually happening to a signal during digit
 ## Resources
 
 - [Wireless Communication Systems Playlist](https://www.youtube.com/watch?v=wPdeF2EnwuM&list=PLTd6ceoshprdYxPhsPcR6yWLMeqsU3t9M)  
-  A helpful introduction to digital communications and wireless system. I used it as a reference while building ModuSim.
+  A helpful introduction to digital communications and wireless systems. I used it as a reference while building ModuSim.
